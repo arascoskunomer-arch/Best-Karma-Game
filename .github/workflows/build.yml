@@ -28,8 +28,7 @@ jobs:
 
       - name: Extract game ZIP
         run: |
-          unzip -q BEST_KARMA_GAME_v0.5.0_CONTROLS_FIXED.zip -d extracted
-          cp -R extracted/. .
+          unzip -q BEST_KARMA_GAME_v0.6.0_PLAYABLE.zip -d extracted
 
       - name: Build APK
         run: gradle assembleDebug
